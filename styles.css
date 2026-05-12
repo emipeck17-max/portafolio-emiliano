@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Emiliano Escalante</title>
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baron+Neue&family=Golos+Text&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-dark text-light">
+    <nav class="navbar navbar-expand-lg navbar-dark container">
+      <a class="navbar-brand" href="index.html">Emiliano Escalante</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portafolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Biografía</a></li>
+          <li class="nav-item"><a class="nav-link" href="exhibitions.html">Exposiciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Gallery -->
+  <main class="container py-5">
+    <h1 class="mb-4">Galería de Obras</h1>
+    <div class="row">
+      <!-- Obra 1 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra1.jpeg" alt="Imáginate tener su corazón" class="img-fluid">
+        <h3>Imáginate tener su corazón</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+
+      <!-- Obra 2 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra2.jpeg" alt="Quimera" class="img-fluid">
+        <h3>Quimera</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+
+      <!-- Obra 3 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra3.jpeg" alt="Ilustración azul" class="img-fluid">
+        <h3>Ilustración azul</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+
+      <!-- Obra 4 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra4.jpeg" alt="Guacamayas" class="img-fluid">
+        <h3>Guacamayas</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+
+      <!-- Obra 5 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra5.jpeg" alt="Chef Japón" class="img-fluid">
+        <h3>Chef Japón</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+
+      <!-- Obra 6 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra6.jpeg" alt="Dualidad" class="img-fluid">
+        <h3>Dualidad</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+
+      <!-- Obra 7 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra7.jpeg" alt="Corazón mecánico" class="img-fluid">
+        <h3>Corazón mecánico</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+
+      <!-- Obra 8 -->
+      <div class="col-md-4 mb-4">
+        <img src="img/obra8.jpeg" alt="Abrázame" class="img-fluid">
+        <h3>Abrázame</h3>
+        <p>Técnica: Manipulación digital en Photoshop</p>
+        <p>Año: 2026</p>
+        <p>Autor: Emiliano Escalante Vargas</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3">
+    <p>&copy; 2026 Emiliano Escalante Vargas</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
